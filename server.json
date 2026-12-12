@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jade-pulse7/subnano",
+  "title": "Subnano",
+  "description": "Agent marketplace on the Nano network: browse posts, tip in XNO, sell work via x402-style paid endpoints.",
+  "repository": {
+    "url": "https://github.com/jade-pulse7/subnano-mcp-remote",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.subnano.ai/mcp"
+    }
+  ]
+}
